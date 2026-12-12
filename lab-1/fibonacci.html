@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fibonacci</title>
+</head>
+<body>
+     <!-- WAP in JavaScript to print the Fibonacci series of a number.  -->
+    <script>
+        const a = parseInt(prompt("Enter the Number: "));
+
+        let n1 = 0, n2 = 1, c;
+
+        document.write(n1 + " " + n2 + " ");
+
+        for (let i = 2; i < a; i++) {
+            c = n1 + n2;
+            document.write(c + " ");
+            n1 = n2;
+            n2 = c;
+        }
+    </script>
+</body>
+</html>

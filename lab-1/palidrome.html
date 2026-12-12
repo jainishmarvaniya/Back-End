@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>palidrome</title>
+</head>
+<body>
+     <!-- WAP in JavaScript to check whether the given number is palindrome or not.  -->
+     <script>
+        let a = parseInt(prompt("Enter the Number: "));
+        let b=a;
+        let rm,rev
+
+        
+        while(a!=0){
+            rem=a%10;
+            rev=rev*10+rem;
+            a=a/10;
+        }
+
+        if(rev==b){
+            document.write(b,"Number is palidrome");
+        }
+        else{
+            document.write(b,"Number is not  palidrome");
+        }
+     </script>
+</body>
+</html>

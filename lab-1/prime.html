@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prime</title>
+</head>
+<body>
+     <!-- WAP in JavaScript to check whether the given no. is prime or not.  -->
+   <script>
+       const a=parseInt(prompt("Enter the Number: "));
+
+       let i,flag=0;
+
+       for(i=2;i<a/2;i++){
+         if(a%i==0){
+            flag=1;
+            break;
+         }
+       }
+
+       if(flag==0){
+           document.write(a+": is prime Number");
+       }
+       else{
+           document.write(a+": is Not prime Number");
+       }
+         
+   </script> 
+</body>
+</html>

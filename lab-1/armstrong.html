@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armstrong</title>
+</head>
+<body>
+    <!-- WAP in JavaScript to check whether the given number is Armstrong or not. -->
+    <script>
+        let a = parseInt(prompt("Enter the Number: "));
+        let b = a; 
+        let digit = 0;
+        let rem = 0;
+
+        let temp = a;
+        while (temp != 0) {
+            digit++;
+            temp = Math.floor(temp / 10);
+        }
+
+        temp = a;
+        while (temp != 0) {
+            let r = temp % 10;
+            rem = rem + Math.pow(r, digit);
+            temp = Math.floor(temp / 10);
+        }
+
+        if (rem == b) {
+            document.write(b + " is an Armstrong Number");
+        } else {
+            document.write(b + " is NOT an Armstrong Number");
+        }
+    </script>
+</body>
+</html>

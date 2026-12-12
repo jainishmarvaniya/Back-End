@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gcd</title>
+</head>
+<body>
+    <!-- WAP in JavaScript to print the GCD of two number.  -->
+    <script>
+         let a = parseInt(prompt("Enter Number 1: "));
+         let b = parseInt(prompt("Enter Number 2: "));
+         let min,gcd;
+
+         if(a>b){
+            min=b;
+         }
+         else{
+             min=a;
+         }
+         let i;
+
+         for(i=1;i<=min;i++){
+             if(a%i==0 && b%i==0){
+                  gcd=i;
+             }
+         }
+
+         document.write("Gcd of "+a+" and "+b+" is ",gcd);
+    </script>
+</body>
+</html>

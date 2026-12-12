@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- . Write an HTML page with JavaScript that takes a number from popup box in the range 0-999 
+and display it in words. If the number is out of range, it should show “out of range” and if it is 
+not a number ,it should show “not a number” message in the result box.  -->
+    <script>
+
+        function numberToWords(num) {
+            let ones = [
+                "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+                "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"
+            ];
+            let tens = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
+            if (num < 20) return ones[num];
+            if (num < 100) {
+                let t = Math.floor(num / 10);
+                let o = num % 10;
+                return tens[t] + (o !== 0 ? " " + ones[o] : "");
+            }
+            if (num < 1000) {
+                let h = Math.floor(num / 100);
+                let rem = num % 100;
+
+                if (rem === 0) return ones[h] + " hundred";
+
+                return ones[h] + " hundred and " + numberToWords(rem);
+            }
+        }
+
+        let num = prompt("Enter a number in range 0-999");
+        if (num < 0 || num > 999) {
+            alert("Invalid Input, Number out of range");
+        }
+        else if (num === NaN) {
+            alert("Invalid Input, Not a number");
+        }
+        else {
+            alert(numberToWords(num));
+        }
+    </script>
+</body>
+
+</html>

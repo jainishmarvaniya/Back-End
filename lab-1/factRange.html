@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prime Range</title>
+</head>
+<body>
+   <!-- WAP in JavaScript to prime number between the given range of number. -->
+<script>
+       
+    let start = parseInt(prompt("Enter Start Number: "));
+    let end = parseInt(prompt("Enter End Number: "));
+
+    document.write("Prime numbers between " + start + " and " + end + ": <br>");
+
+    for (let num = start; num <= end; num++) {
+
+        if (num < 2) continue; 
+
+        let prime = true;
+
+        for (let i = 2; i <= Math.sqrt(num); i++) {
+            if (num % i === 0) {
+                prime = false;
+                break;
+            }
+        }
+
+        if (prime)
+            document.write(num + " ");
+    }
+
+</script>
+
+</body>
+</html>

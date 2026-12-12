@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prog 11</title>
+</head>
+<body>
+    <!-- Write a JavaScript to take 2-digit number and then separate these 2 digits, then multiply ƒrst 
+    digit by itself for second digit times.(For example, 23 should be separated as 2 and 3. 2 should multiply with itself 3 times).   -->
+    <script>
+        let a = parseInt(prompt("Enter the Number: "));
+        let b=a;
+        let i,rem,rev=0,div,ans = 1;
+
+        div = a%10;  
+
+        while (a>0) {
+            rem=a%10;
+            rev=rev*10+rem;
+            a=Math.floor(a/10);
+        }
+
+        let div1 = rev%10;
+
+        for (i = 1; i <= div; i++) {
+            ans = ans * div1;
+        }
+
+        document.write("ans is :", ans);
+    </script>
+</body>
+</html>

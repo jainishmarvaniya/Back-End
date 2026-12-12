@@ -1,0 +1,13 @@
+# Folders to ignore
+student_project_management/
+TA(Backend)/
+TA-backend-main/
+node_modules/
+
+# Zip files to ignore
+SPMSFrontEnd.zip
+student-project Back End.zip
+
+# Word documents to ignore
+*.doc
+*.docx

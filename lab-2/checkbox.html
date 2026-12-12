@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>checkbox</title>
+</head>
+<body>
+     <!-- Write a JavaScript having a list of checkbox and by clicking on checkbox, it should show list 
+of selected value in comma separated format. (e.g. list of roll number as checkbox value, and 
+display selected roll number in comma separated format)  -->
+
+    <input type="checkbox" value="1" class="roll"/>1
+    <input type="checkbox" value="2" class="roll"/>2 
+    <input type="checkbox" value="3" class="roll"/>3
+    <input type="checkbox" value="4" class="roll"/>4
+    <input type="checkbox" value="5" class="roll"/>5 
+    <input type="checkbox" value="6" class="roll"/>6
+
+      <p>selected values:</p>
+    <script>
+         let select="";
+         let checkboxes=document.getElementsByClassName('roll')
+
+         for(let checkbox of checkboxes){
+             
+            checkbox.addEventListener('change',(e)=>{
+                 select=''
+
+                 for(let cb of checkboxes){
+                     if(cb.checked){
+                        select+=cb.value+" , ";
+                     }
+                 }
+                 document.querySelector('p').innerText="selected values: "+select;
+            })
+         }
+
+    </script>
+</body>
+</html>

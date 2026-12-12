@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pattern 2</title>
+</head>
+<body>
+     <!-- WAP to display given patterns using JavaScript.  -->
+    <script>
+          const n=parseInt(prompt("Enter the Number: "));
+        let i,j,k,count=1,count1=2;
+
+        for(i=1;i<=n;i++){
+             
+            for(k=n-i;k>0;k--){
+                document.write("&nbsp;")
+            }
+
+            for(j=1;j<=i;j++){
+                if(i>2){
+                    if(j==1 && j==n){
+                        document.write(count);
+                    }
+                    else{
+                        document.write(count1);
+                    }
+                }
+            }
+             document.write("<br>");
+             count1++;
+        }
+    </script>
+</body>
+</html>
